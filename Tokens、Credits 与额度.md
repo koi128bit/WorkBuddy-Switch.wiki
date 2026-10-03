@@ -12,7 +12,7 @@
 
 ## 本地 Token
 
-读取 `~/.workbuddy/projects/**/*.jsonl` 中 assistant 消息的 `providerData.rawUsage` 与 `providerData.usage`。仅在文件大小或修改时间变化时重新解析，按会话与消息 ID 去重；缺少 ID 时使用稳定内容哈希。
+读取 `~/.workbuddy/projects/**/*.jsonl` 中 assistant 消息和工具调用的 `providerData.rawUsage` 与 `providerData.usage`。仅在文件大小或修改时间变化时重新解析，按会话与记录 ID 去重；缺少 ID 时使用稳定内容哈希。
 
 ```text
 净输入 = prompt - 缓存读取 - 缓存写入
@@ -21,7 +21,7 @@
 推理   = 输出的子集，不再次加入总量
 ```
 
-缓存字段不能比总输入还大，重复缓存和推理不会重复计数。账号归属通过本地 `sessions.user_id` 映射：迁移会话后按新归属统计；无法映射归属的日志只计入「全部账号」。它不追溯原始计费账号。
+独立请求即使共用 trace ID 仍分别计数，不以 trace ID 合并工具调用。缓存字段不能比总输入还大，重复缓存和推理不会重复计数。账号归属通过本地 `sessions.user_id` 映射：迁移会话后按新归属统计；无法映射归属的日志只计入「全部账号」。它不追溯原始计费账号。
 
 ## 记录 Credits
 
