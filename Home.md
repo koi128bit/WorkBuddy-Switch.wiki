@@ -1,8 +1,8 @@
 # WorkBuddy Switch 使用指南
 
-WorkBuddy Switch 1.0 是支持 macOS 与 Windows 的 WorkBuddy 多账号管理应用。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。
+WorkBuddy Switch 1.1 支持 macOS 与 Windows，管理 WorkBuddy、Trae CN 和 Qoder CN 的独立账号。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。
 
-应用需要先安装 WorkBuddy 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
+按需安装 WorkBuddy、Trae CN 或 Qoder CN 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
 
 ![账号界面，演示数据](https://raw.githubusercontent.com/koi128bit/WorkBuddy-Switch/main/.github/assets/dark.png)
 
@@ -14,7 +14,11 @@ WorkBuddy Switch 1.0 是支持 macOS 与 Windows 的 WorkBuddy 多账号管理�
 4. [配置自动签到、旅行与个人偏好](设置说明)。
 5. [从菜单栏快速操作](菜单栏与状态栏)，或[继续本地对话](恢复与跨账号继续对话)。
 
-## 五个页面
+## 选择客户端
+
+在侧栏「客户端」选择 WorkBuddy、Trae CN 或 Qoder CN，主窗口与菜单栏共用选择。Trae CN 和 Qoder CN 提供本机登录快照管理，使用前请阅读[国内版客户端指南](Trae-CN-与-Qoder-CN)。
+
+## WorkBuddy 五个页面
 
 | 页面 | 用途                                                               |
 | ---- | ------------------------------------------------------------------ |
@@ -28,6 +32,7 @@ WorkBuddy Switch 1.0 是支持 macOS 与 Windows 的 WorkBuddy 多账号管理�
 
 ## 常用文档
 
+- [Trae CN 与 Qoder CN](Trae-CN-与-Qoder-CN)
 - [账号保存与快速切换](账号保存与快速切换)
 - [网页登录与新版加密凭据](网页登录与新版凭据)
 - [一键领积分与猫猫旅行](签到与猫猫旅行)
