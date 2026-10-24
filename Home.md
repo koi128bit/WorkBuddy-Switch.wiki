@@ -1,6 +1,6 @@
 # WorkBuddy Switch 使用指南
 
-WorkBuddy Switch 1.1 支持 macOS 与 Windows，管理 WorkBuddy、Trae CN 和 Qoder CN 的独立账号。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。
+WorkBuddy Switch 1.2 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。
 
 按需安装 WorkBuddy、Trae CN 或 Qoder CN 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
 
@@ -16,7 +16,7 @@ WorkBuddy Switch 1.1 支持 macOS 与 Windows，管理 WorkBuddy、Trae CN 和 Q
 
 ## 选择客户端
 
-在侧栏「客户端」选择 WorkBuddy、Trae CN 或 Qoder CN，主窗口与菜单栏共用选择。Trae CN 和 Qoder CN 提供本机登录快照管理，使用前请阅读[国内版客户端指南](Trae-CN-与-Qoder-CN)。
+在侧栏「客户端」选择产品和地区，主窗口与菜单栏共用选择。Trae 与 Qoder 支持真实 UID、官方网页登录、续期及完整客户端快照关联，使用前请阅读[客户端指南](Trae-CN-与-Qoder-CN)。
 
 ## WorkBuddy 五个页面
 
@@ -32,7 +32,7 @@ WorkBuddy Switch 1.1 支持 macOS 与 Windows，管理 WorkBuddy、Trae CN 和 Q
 
 ## 常用文档
 
-- [Trae CN 与 Qoder CN](Trae-CN-与-Qoder-CN)
+- [Trae / Qoder 国内与国际版](Trae-CN-与-Qoder-CN)
 - [账号保存与快速切换](账号保存与快速切换)
 - [网页登录与新版加密凭据](网页登录与新版凭据)
 - [一键领积分与猫猫旅行](签到与猫猫旅行)

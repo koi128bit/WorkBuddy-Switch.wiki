@@ -1,1 +1,1 @@
-WorkBuddy Switch 1.1 · 独立社区工具 · [下载](https://github.com/koi128bit/WorkBuddy-Switch/releases/latest) · [MIT](https://github.com/koi128bit/WorkBuddy-Switch/blob/main/LICENSE) · [安全与隐私](https://github.com/koi128bit/WorkBuddy-Switch/blob/main/SECURITY.md)
+WorkBuddy Switch 1.2 · 独立社区工具 · [下载](https://github.com/koi128bit/WorkBuddy-Switch/releases/latest) · [MIT](https://github.com/koi128bit/WorkBuddy-Switch/blob/main/LICENSE) · [安全与隐私](https://github.com/koi128bit/WorkBuddy-Switch/blob/main/SECURITY.md)
