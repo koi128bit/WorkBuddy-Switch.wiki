@@ -1,6 +1,6 @@
 # WorkBuddy Switch 使用指南
 
-WorkBuddy Switch 1.4 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。
+WorkBuddy Switch 1.5 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。1.5 新增 PKG 覆盖安装和固定位置升级，保留账号与设置。
 
 按需安装 WorkBuddy、Trae CN 或 Qoder CN 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
 
