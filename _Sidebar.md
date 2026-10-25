@@ -1,6 +1,7 @@
-**WorkBuddy Switch 1.7**
+**WorkBuddy Switch 1.8**
 
 - [指南首页](Home)
+- [总览与数据图表](总览与数据图表)
 - [安装与首次启动](安装与首次启动)
 - [Trae / Qoder 国内与国际版](Trae-CN-与-Qoder-CN)
 - [账号保存与快速切换](账号保存与快速切换)

@@ -1,10 +1,10 @@
 # WorkBuddy Switch 使用指南
 
-WorkBuddy Switch 1.7.0 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。账号、积分、对话、用量与设置统一为简洁原生灰阶风格，保留原猫咪图标，支持浅色、深色和跟随系统。支持 PKG 覆盖安装和固定位置升级；1.6 扩展一键任务、异步计分回读及解锁后继续执行，保留账号与设置。
+WorkBuddy Switch 1.8.0 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。全界面采用 Raycast Dark：深色毛玻璃、紧凑列表、细分隔线和珊瑚红强调，保留原猫咪图标与固定位置覆盖升级。新增总览、交互图表、每日数据表和命令搜索；账号、任务、API 密钥和原设置继续保留。
 
 按需安装 WorkBuddy、Trae CN 或 Qoder CN 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
 
-![账号界面，演示数据](https://raw.githubusercontent.com/koi128bit/WorkBuddy-Switch/main/.github/assets/dark.png)
+![总览，演示数据](https://raw.githubusercontent.com/koi128bit/WorkBuddy-Switch/main/.github/assets/overview.png)
 
 ## 从这里开始
 
@@ -18,14 +18,16 @@ WorkBuddy Switch 1.7.0 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Tra
 
 在侧栏「客户端」选择产品和地区，主窗口与菜单栏共用选择。Trae 与 Qoder 支持真实 UID、官方网页登录、续期及完整客户端快照关联，使用前请阅读[客户端指南](Trae-CN-与-Qoder-CN)。
 
-## WorkBuddy 五个页面
+## WorkBuddy 页面
 
 | 页面 | 用途                                                               |
 | ---- | ------------------------------------------------------------------ |
+| 总览 | 已查积分、临期积分、近 7 天趋势、账号分布、任务与本机服务 |
 | 账号 | 登录快照、网页登录、搜索、收藏、备注、安全切换、多选领取与加密备份 |
 | 积分 | 一键做任务、成长进度、签到、猫猫旅行、自动任务与执行记录           |
 | 对话 | 搜索、归属筛选、回收站恢复与跨账号继续                             |
 | 用量 | Token 分项、日期范围、账号筛选、模型与对话排行、CSV                |
+| API | 本机 OpenAI 兼容接口、账号池、请求趋势、Token、成功率与延迟 |
 | 设置 | 常规、自动任务、外观与隐私、连接与路径、数据与备份、关于与更新     |
 
 所有截图使用演示账号和模拟数据。官方资格、余额和奖励以实际查询为准。
@@ -47,3 +49,6 @@ WorkBuddy Switch 1.7.0 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Tra
 [下载最新版](https://github.com/koi128bit/WorkBuddy-Switch/releases/latest) · [项目仓库](https://github.com/koi128bit/WorkBuddy-Switch)
 
 1.7 新增[本机 API](本机-API)：选择账号后启动 OpenAI 兼容接口，提供独立加密密钥、模型目录、流式回复、限额及请求用量。
+
+
+按 `⌘ / Ctrl + K` 打开命令搜索，以方向键选择入口、回车打开、Esc 关闭。详见[总览与数据图表](总览与数据图表)。

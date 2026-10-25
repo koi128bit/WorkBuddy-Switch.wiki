@@ -18,3 +18,7 @@ curl http://127.0.0.1:8317/v1/chat/completions \
   -H 'Content-Type: application/json' \
   -d '{"model":"fast-model","messages":[{"role":"user","content":"你好"}],"max_tokens":256}'
 ```
+
+## 1.8 请求分析
+
+选择 7 / 30 天与请求量 / Token，查看保留记录中的日趋势、成功率、P50 / P95 延迟和模型分布。范围仅覆盖最近 100 条元数据，按北京时间分日；累计计数另列。未知用量单独标记，无记录时不展示虚构趋势。延迟统计包括区间内成功、失败和取消的请求。
