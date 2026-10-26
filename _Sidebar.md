@@ -1,4 +1,4 @@
-**WorkBuddy Switch 1.8**
+**WorkBuddy Switch 1.9**
 
 - [指南首页](Home)
 - [总览与数据图表](总览与数据图表)
