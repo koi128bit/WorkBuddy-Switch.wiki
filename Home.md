@@ -1,6 +1,6 @@
 # WorkBuddy Switch 使用指南
 
-WorkBuddy Switch 1.9.0 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。全界面采用 Raycast Dark：深色毛玻璃、紧凑列表、细分隔线和珊瑚红强调，使用裁切后的渐变猫咪图标与固定位置覆盖升级。1.9 新增 Responses / Anthropic Messages、当前模型目录、零积分换号与任务依赖连续执行；账号、任务、API 密钥和原设置继续保留。
+WorkBuddy Switch 1.9.1 支持 macOS、Windows 与 Linux，管理 WorkBuddy、Trae、Qoder 国内与国际版的六个独立账号入口。全界面采用 Raycast Dark：深色毛玻璃、紧凑列表、细分隔线和珊瑚红强调，使用裁切后的渐变猫咪图标与固定位置覆盖升级。1.9 新增 Responses / Anthropic Messages、当前模型目录、零积分换号与任务依赖连续执行；1.9.1 取消本机 API 的输出 Token 限额。账号、任务、API 密钥和原设置继续保留。
 
 按需安装 WorkBuddy、Trae CN 或 Qoder CN 桌面版。本项目是独立社区工具，与 WorkBuddy 官方没有隶属关系。
 
